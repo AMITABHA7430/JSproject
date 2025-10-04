@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Laundry Services Web App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init('YOUR_USER_ID');
+    })();
+  </script>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      
+      <img src="https://static.vecteezy.com/system/resources/previews/007/610/185/non_2x/laundry-logo-design-template-emblem-concept-design-creative-symbol-icon-free-vector.jpg" alt="Logo" /> 
+      Logo
+    </div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+    <div class="user">Username</div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <h1>Revitalize Your Clothes with Expert <span>Laundry Services!</span></h1>
+      <p>From premium dry cleaning to swift wash and fold, we deliver care and convenience. Schedule a pickup and rediscover the freshness of your clothes today!</p>
+      <button id="bookServiceBtn">Book a service today</button>
+    </div>
+    <div class="hero-right">
+      
+      <img src="https://i.pinimg.com/736x/df/4d/f7/df4df76c2d5d181062f0099a707f3d8c.jpg" alt="Laundry" />
+      <img src="https://img.icons8.com/color/200/000000/laundry.png" alt="Laundry">
+    </div>
+  </section>
+
+  <section class="achievements">
+    <div>15+ Laundry Services</div>
+    <div>240+ Happy Customers</div>
+    <div>2+ Yrs Experience</div>
+  </section>
+
+  <section id="services" class="service-overview">
+    <h2>Our Services</h2>
+    <ul id="serviceList"></ul>
+    <div class="add-note">Add the items to the cart and book now</div>
+  </section>
+
+  <section class="booking-services" id="bookingSection">
+    <div class="booking-left">
+      <h3>Added Items</h3>
+      <ul id="cartItems"></ul>
+      <div>Total Amount: ₹<span id="totalAmount">0</span></div>
+    </div>
+    <div class="booking-right">
+      <h3>Book Now</h3>
+      <form id="bookingForm">
+        <input type="text" name="fullName" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email ID" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <button type="submit">Book now</button>
+      </form>
+      <div id="confirmationMessage"></div>
+    </div>
+  </section>
+
+  <section class="quality-description">
+    <h2>Why Choose Us?</h2>
+    <div class="qualities">
+     
+      <div>Premium Services</div>
+      <div>Quick Support</div>
+      <div>Hassle-free Delivery</div>
+      <div>Affordable Prices</div>
+    </div>
+    <p>Premium services, quick support, timely delivery, and affordable prices make our service stand apart from competitors.</p>
+  </section>
+
+  <section class="newsletter-subscription">
+    <h2>Subscribe to our newsletter</h2>
+   
+   <img src="https://thumbs.dreamstime.com/b/email-marketing-icon-envelope-153072287.jpg" alt="Newsletter" /> 
+    <form id="newsletterForm">
+      <input type="text" placeholder="Full name" required>
+      <input type="email" placeholder="Email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-logo">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTlC-Z89Yrq0R1-OoJBjqJzp5BOXyZ8o7Vgw&s" alt="Logo" /> -->
+      
+    </div>
+    <div class="footer-links">
+      <a href="#about">About Us</a>
+      <a href="#">FAQs</a>
+      <a href="#">Terms of Service</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <div class="footer-social">
+     
+     <img src="https://static.vecteezy.com/system/resources/previews/018/930/698/non_2x/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook" />
+      <img src="https://www.shutterstock.com/image-illustration/twitter-new-logo-old-evolution-260nw-2337688955.jpg" alt="Twitter" />
+       <img src="https://m.media-amazon.com/images/I/51FFY8JKggL._UF894,1000_QL80_.jpg" alt="Instagram" />
+      <a href="#">Fb</a>
+      <a href="#">Tw</a>
+      <a href="#">Ig</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
